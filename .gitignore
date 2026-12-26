@@ -1,0 +1,46 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Competition artifacts / generated outputs
+logs/
+results/
+*.zip
+*.pkl
+*.pth
+*.ckpt
+training_logs.txt
+
+# Image Impeccable — generated data, checkpoints, submissions
+2024/Image Impeccable/training_data_processed/
+2024/Image Impeccable/checkpoint/
+2024/Image Impeccable/predictions/
+2024/Image Impeccable/submission_files/
+2024/Image Impeccable/test_data/
+2024/Image Impeccable/image-impeccable-train-data/
+
+# Unbreak my Seismic — intermediate datasets and submission
+2023/Unbreak my Seismic/train_unbreak_dataset.csv
+2023/Unbreak my Seismic/testdf_raw/
+2023/Unbreak my Seismic/testdf_predicted/
+2023/Unbreak my Seismic/constructed_image/
+2023/Unbreak my Seismic/submission.json
+
+# Parallel Perspectives — generated datasets and submission
+2023/Parallel Perspectives/train_dataset_edge_pearson.csv
+2023/Parallel Perspectives/test_dataset_edge_pearson.csv
+2023/Parallel Perspectives/test_result_edge_pearson.csv
+2023/Parallel Perspectives/outputpic/
+2023/Parallel Perspectives/submission.json
+
+# Brick by Brick — raw & extracted data, generated submissions
+# (placeholder .gitkeep files are kept so the folder structure stays documented)
+2025/Brick by Brick/solution_naivebaes/input_raw_train_data/*
+2025/Brick by Brick/solution_naivebaes/input_raw_test_data/*
+2025/Brick by Brick/solution_naivebaes/input_raw_other_test_data/*
+2025/Brick by Brick/solution_naivebaes/train_data_extract/*
+2025/Brick by Brick/solution_naivebaes/test_data_extract/*
+2025/Brick by Brick/solution_naivebaes/other_test_data_extract/*
+2025/Brick by Brick/solution_naivebaes/final_submission_file/*
+!2025/Brick by Brick/solution_naivebaes/**/.gitkeep
