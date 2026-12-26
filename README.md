@@ -10,8 +10,8 @@ Each entry includes notes on the challenge, my approach, the results, and whatev
 
 ## Competitions
 
-| Year | Competition | Host | Result | Prize |
-| --- | --- | --- | --- | --- |
+| Year | Competition | Host | Result |
+| --- | --- | --- | --- |
 | 2026 | [No Second Guessing](2026/No%20Second%20Guess/README.md) | ThinkOnward | 🥇 1st place | Cash |
 | 2025 | [Brick by Brick 2024](2025/Brick%20by%20Brick/README.md) | AIcrowd / UNSW Sydney | 🥉 3rd place (Team NaiveBaes) | Cash + travel grant |
 | 2024 | [Image Impeccable](2024/Image%20Impeccable/README.md) | ThinkOnward | 🥉 3rd place + Honorable Mention | Cash |
