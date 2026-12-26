@@ -27,7 +27,7 @@ Each competition write-up documents the challenge, solution methodology, results
 ## License
 
 Unless otherwise noted, this repository is licensed under
-**MIT + No Capture (MITNC-1.1)**. See [LICENSE](LICENSE).
+**MIT + No Capture (MITNC-1.1)**. See [LICENSE](LICENSE). (tl;dr MIT-style freedom for everyone except AI companies that exploit public knowledge while restricting public AI research or exclusive-gating frontier capabilities.)
 
 The following components retain their original Apache-2.0 license:
 
