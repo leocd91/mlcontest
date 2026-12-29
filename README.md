@@ -18,7 +18,7 @@ Each entry includes notes on the challenge, my approach, the results, and whatev
 | 2023 | [Unbreak my Seismic](2023/Unbreak%20my%20Seismic/README.md) | ThinkOnward | 🥈 2nd place | Cash |
 | 2023 | [Parallel Perspectives](2023/Parallel%20Perspectives/README.md) | ThinkOnward | Final Submission (Top 10) | — |
 | 2022 | [Detect Text on Crossplots](2022/Detect%20Text%20on%20Crossplots/README.md) | Xeek / Shell | 🥇 1st place | Cash |
-| 2022 | [Data Purchasing Challenge](2022/Data%20Purchasing%20Challenge/README.md) | AIcrowd / ZEW | 🏅 Community Contribution Prize (~12th overall) | Drone |
+| 2022 | [Data Purchasing Challenge](2022/Data%20Purchasing%20Challenge/README.md) | AIcrowd / ZEW | 🏅 Community Contribution Prize, (2nd public, 12th private) | Drone |
 | 2021 | [Seismic Facies Identification](2021/Seismic%20Facies%20Identification%20Challenge/README.md) | AIcrowd / SEAM AI | 🏅 Community Contribution Prize (×2) | Drone + Oculus VR |
 
 
